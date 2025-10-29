@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe with Minimax</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Play Tic-Tac-Toe against an unbeatable AI using the Minimax algorithm.">
+</head>
+<body>
+    <main class="container">
+        <h1 class="title">Tic‑Tac‑Toe</h1>
+        <div class="controls">
+            <div class="markers">
+                <span>Human: <strong>X</strong></span>
+                <span>AI: <strong>O</strong></span>
+            </div>
+            <div class="buttons">
+                <button id="newGameBtn" type="button" aria-label="Start new game">New Game</button>
+                <button id="aiFirstBtn" type="button" aria-label="Let AI move first">AI First</button>
+            </div>
+        </div>
+
+        <div id="board" class="board" role="grid" aria-label="Tic Tac Toe Board">
+            <!-- 9 cells -->
+            <button class="cell" data-index="0" role="gridcell" aria-label="Cell 1"></button>
+            <button class="cell" data-index="1" role="gridcell" aria-label="Cell 2"></button>
+            <button class="cell" data-index="2" role="gridcell" aria-label="Cell 3"></button>
+            <button class="cell" data-index="3" role="gridcell" aria-label="Cell 4"></button>
+            <button class="cell" data-index="4" role="gridcell" aria-label="Cell 5"></button>
+            <button class="cell" data-index="5" role="gridcell" aria-label="Cell 6"></button>
+            <button class="cell" data-index="6" role="gridcell" aria-label="Cell 7"></button>
+            <button class="cell" data-index="7" role="gridcell" aria-label="Cell 8"></button>
+            <button class="cell" data-index="8" role="gridcell" aria-label="Cell 9"></button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite">Your turn.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+<style>
+    /* Optional inline fallback if CSS fails to load */
+    .no-css { display:none; }
+    @supports not (display: grid) {
+        body { font-family: Arial, sans-serif; padding: 16px; }
+    }
+    @supports (display: grid) { .no-css { display:none; } }
+    noscript { color: #b00020; }
+    
+</style>
+</html>
+
